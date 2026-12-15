@@ -39,7 +39,7 @@
 Исключениями являются:
 - Раны отдельно взятых уровней (Individual Levels, ILs, илки). **Читы разрешены до забега, но запрещены во время самого рана.**
 - Раны в категории ["Any% Cheats"](https://www.speedrun.com/gtamemes?h=san-andreas-any-cheats-original&x=xk9jn84d-68k67qn2.xqkmy8dl-jlzw6gyl.013e093q)
-- Иные условия, которые будут обговорены в соответствующих разделах на [speedrun.com](https://www.speedrun.com/gtasa)
+- Иные условия, которые были обговорены в соответствующих разделах на [speedrun.com](https://www.speedrun.com/gtasa)
 
 
 # ДЛЯ МОДЕРАТОРОВ / ВЕРИФЕРОВ
