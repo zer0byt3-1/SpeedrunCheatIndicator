@@ -53,5 +53,5 @@
 В качестве алгоритма будет использоваться SHA-256, а качестве эталона будет использоваться сборка с [SSP](https://github.com/Grovespaz/SpeedrunSilentPatch) от самого известного русскоговорящего стримера / ютубера - d1spenc (aka d1spencer of SHEESH)
 
 # Разработчик:
-zer0byt3. (aka undefined_of_sheesh)
+zer0byt3.
 
